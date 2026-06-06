@@ -1,7 +1,7 @@
 
 // if else
 
-let temp = prompt('Inserisci la temperatura');
+let temp = Number(prompt('Inserisci la temperatura'));
 
 if(temp < -10){
     console.log(`copriti...ancora ti raffreddi`);
@@ -19,5 +19,6 @@ if(temp < -10){
     console.log(`lu mare, lu sole, li ientu`);
     
 }
+
 
 
